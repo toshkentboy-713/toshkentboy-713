@@ -9,7 +9,7 @@
 I build practical software, explore AI-powered solutions, and turn ideas into working projects.
 
 [![GitHub followers](https://img.shields.io/github/followers/toshkentboy-713?style=for-the-badge&logo=github&label=Followers)](https://github.com/toshkentboy-713?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=toshkentboy-713&style=for-the-badge&color=blueviolet)](https://github.com/toshkentboy-713)
+[![Profile views](https://komarev.com/ghpvc/?username=toshkentboy-713&style=for-the-badge&color=9B8AFB)](https://github.com/toshkentboy-713)
 
 </div>
 
@@ -64,10 +64,10 @@ I build practical software, explore AI-powered solutions, and turn ideas into wo
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=toshkentboy-713&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toshkentboy-713&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=toshkentboy-713&show_icons=true&hide_border=true&bg_color=1B1B27&title_color=79A9FF&icon_color=B58AF5&text_color=45C4B0&rank_icon=github" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toshkentboy-713&layout=compact&hide_border=true&bg_color=1B1B27&title_color=79A9FF&text_color=45C4B0&langs_count=6" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=toshkentboy-713&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=toshkentboy-713&hide_border=true&background=1B1B27&ring=79A9FF&fire=B58AF5&currStreakLabel=79A9FF&sideLabels=45C4B0&currStreakNum=E6E6F0&sideNums=79A9FF&dates=9A9AAF" alt="GitHub contribution streak" />
 
 </div>
 
