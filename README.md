@@ -1,84 +1,131 @@
-<!-- Profile README for https://github.com/toshkentboy-713 -->
+<!-- Colorful profile README for Toshkentboy -->
 
 <div align="center">
 
-# Hi, I'm Toshkentboy 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:F107A3&height=220&section=header&text=TOSHKENTBOY&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Automation%20Builder&descAlignY=60&descSize=17" width="100%" alt="Colorful profile banner"/>
 
-### Python Developer • AI Enthusiast • Automation Builder
+<a href="https://github.com/toshkentboy-713">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00C9FF&center=true&vCenter=true&width=700&lines=Building+useful+Python+tools+%F0%9F%90%8D;Exploring+AI+and+intelligent+automation+%F0%9F%A4%96;Turning+ideas+into+working+software+%E2%9A%A1" alt="Typing introduction"/>
+</a>
 
-I build practical software, explore AI-powered solutions, and turn ideas into working projects.
+<br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/toshkentboy-713?style=for-the-badge&logo=github&label=Followers)](https://github.com/toshkentboy-713?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=toshkentboy-713&style=for-the-badge&color=blueviolet)](https://github.com/toshkentboy-713)
+<a href="https://github.com/toshkentboy-713?tab=followers"><img src="https://img.shields.io/github/followers/toshkentboy-713?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=7B2FF7" alt="Followers"/></a>
+<a href="https://github.com/toshkentboy-713"><img src="https://komarev.com/ghpvc/?username=toshkentboy-713&style=for-the-badge&color=00C9FF&label=PROFILE+VIEWS" alt="Profile views"/></a>
+<a href="https://github.com/toshkentboy-713?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-F107A3?style=for-the-badge&logo=github" alt="Repositories"/></a>
 
 </div>
 
 ---
 
-## 🚀 About Me
+<img align="right" width="150" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding animation"/>
+
+## 🌟 About Me
 
 - 🐍 Focused on **Python development**, scripting, and automation.
-- 🤖 Exploring **Artificial Intelligence**, AI agents, and practical machine-learning applications.
+- 🤖 Exploring **Artificial Intelligence**, AI agents, and practical ML applications.
 - ⚙️ Interested in backend development, APIs, bots, and workflow automation.
-- 🧰 Building and experimenting with tools for real-world problems.
-- 🐧 Working with Linux and exploring self-hosted development environments.
-- 📚 Continuously learning, testing ideas, and improving my engineering skills.
+- 🐧 Working with Linux and self-hosted development environments.
+- 🚀 Learning by building, testing, and improving real projects.
 
-> I believe in learning by building: start with an idea, write the code, test it, and make it better.
+<br clear="right"/>
 
-## 🛠️ Technologies & Tools
+> 💡 **My mindset:** Build • Test • Learn • Improve
+
+## 🎨 Tech Stack
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,nodejs,react,git,github,linux,docker,postgres,vscode&perline=6)](https://skillicons.dev)
+### 💻 Languages & Development
+<img src="https://skillicons.dev/icons?i=python,js,html,css,nodejs,react&theme=dark" alt="Languages and development tools"/>
+
+### 🧠 AI, Backend & Infrastructure
+<img src="https://skillicons.dev/icons?i=docker,postgres,linux,git,github,vscode&theme=dark" alt="Infrastructure and developer tools"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-7B2FF7?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/Automation-00A896?style=for-the-badge&logo= zapier&logoColor=white" alt="Automation"/>
+<img src="https://img.shields.io/badge/REST_APIs-F97316?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/MetaTrader_5-00A86B?style=for-the-badge" alt="MetaTrader 5"/>
 
 </div>
 
-### Current focus
-- **Programming:** Python, JavaScript, HTML, CSS
-- **AI & automation:** AI tools, agent workflows, scripting, process automation
-- **Backend & data:** Node.js, REST APIs, PostgreSQL, JSON
-- **Infrastructure:** Ubuntu/Linux, Docker, self-hosted services
-- **Trading technology:** MetaTrader 5 tools and strategy automation
+### 🔭 Current Focus
 
-*Some technologies are areas of active learning and experimentation; I aim to show practical progress rather than overstate proficiency.*
-
-## 🧩 Projects
-
-| Project | What it is |
+| Area | Exploring |
 |---|---|
-| [SendEGram](https://github.com/toshkentboy-713/SendEGram) | Telegram-related messaging and automation project. |
-| [Payvandlash2Alarm_bot](https://github.com/toshkentboy-713/Payvandlash2Alarm_bot) | A bot project focused on welding-process notifications and alerts. |
-| Zippida | An online-shop prototype exploring frontend, backend, order handling, and Telegram integration. |
-| Exness History Exporter | A Python project for exporting trading history for analysis and backtesting. |
+| 🐍 Programming | Python, JavaScript, clean code |
+| 🤖 AI & Automation | AI tools, agent workflows, scripting |
+| 🌐 Backend | Node.js, REST APIs, JSON, PostgreSQL |
+| 🐧 Infrastructure | Ubuntu/Linux, Docker, self-hosting |
+| 📈 Trading Technology | MetaTrader 5 tools and strategy automation |
 
-## 🎯 What I'm Learning
+<sub>Some technologies are active learning areas and experiments. I focus on practical progress and honest skill representation.</sub>
 
-- Building useful AI assistants and agent-based workflows
-- Writing cleaner, maintainable Python applications
-- Developing APIs and connecting services
-- Deploying applications with Docker on Linux
-- Working with databases and automation pipelines
+## 🚀 Featured Projects
 
-## 📊 GitHub Overview
+<table>
+<tr>
+<td width="50%">
+<h3>📨 SendEGram</h3>
+<p>Telegram-related messaging and automation project.</p>
+<a href="https://github.com/toshkentboy-713/SendEGram"><img src="https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white" alt="View SendEGram"/></a>
+</td>
+<td width="50%">
+<h3>🔔 Payvandlash2Alarm_bot</h3>
+<p>A bot project focused on welding-process notifications and alerts.</p>
+<a href="https://github.com/toshkentboy-713/Payvandlash2Alarm_bot"><img src="https://img.shields.io/badge/VIEW_PROJECT-00A896?style=for-the-badge&logo=github&logoColor=white" alt="View Payvandlash2Alarm_bot"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🛒 Zippida</h3>
+<p>Online-shop prototype exploring frontend, backend, order handling, and Telegram integration.</p>
+</td>
+<td width="50%">
+<h3>📊 Exness History Exporter</h3>
+<p>Python project for exporting trading history for analysis and backtesting.</p>
+</td>
+</tr>
+</table>
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=toshkentboy-713&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toshkentboy-713&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=toshkentboy-713&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C9FF&icon_color=F107A3&text_color=FFFFFF&rank_icon=github" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toshkentboy-713&layout=compact&hide_border=true&bg_color=0D1117&title_color=7B2FF7&text_color=FFFFFF" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=toshkentboy-713&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="90%" src="https://streak-stats.demolab.com?user=toshkentboy-713&hide_border=true&background=0D1117&ring=F107A3&fire=FFB000&currStreakLabel=00C9FF&sideLabels=FFFFFF&dates=9CA3AF" alt="GitHub contribution streak"/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=toshkentboy-713&bg_color=0D1117&color=00C9FF&line=7B2FF7&point=F107A3&area=true&hide_border=true" alt="Contribution activity graph"/>
 
 </div>
 
-## 🤝 Let's Connect
-
-- GitHub: [@toshkentboy-713](https://github.com/toshkentboy-713)
+## 🌱 Currently Learning
 
 <div align="center">
 
-**Thanks for visiting my profile!** ⭐
+<img src="https://img.shields.io/badge/AI_Agents-7B2FF7?style=flat-square" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Python_Engineering-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Engineering"/>
+<img src="https://img.shields.io/badge/API_Development-F97316?style=flat-square" alt="API Development"/>
+<img src="https://img.shields.io/badge/Docker_&_Linux-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker and Linux"/>
+<img src="https://img.shields.io/badge/Database_Design-336791?style=flat-square&logo=postgresql&logoColor=white" alt="Database Design"/>
 
-*Build • Learn • Improve • Repeat*
+</div>
+
+## 🤝 Connect
+
+<div align="center">
+
+<a href="https://github.com/toshkentboy-713"><img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+### ⭐ Thanks for visiting my profile!
+
+**<span style="color:#00C9FF">Build</span> • <span style="color:#7B2FF7">Learn</span> • <span style="color:#F107A3">Improve</span>**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F107A3,50:7B2FF7,100:00C9FF&height=110&section=footer" width="100%" alt="Colorful footer"/>
 
 </div>
