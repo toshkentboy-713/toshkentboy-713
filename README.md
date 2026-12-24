@@ -2,17 +2,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0B3D91,100:00B4FF&height=220&section=header&text=TOSHKENTBOY&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Automation%20Builder&descAlignY=60&descSize=17" width="100%" alt="Colorful profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:3A2A0A,100:D4AF37&height=220&section=header&text=TOSHKENTBOY&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Automation%20Builder&descAlignY=60&descSize=17" width="100%" alt="Premium black and gold profile banner"/>
 
 <a href="https://github.com/toshkentboy-713">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+useful+Python+tools+%F0%9F%90%8D;Exploring+AI+and+intelligent+automation+%F0%9F%A4%96;Turning+ideas+into+working+software+%E2%9A%A1" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F5C542&center=true&vCenter=true&width=700&lines=Building+useful+Python+tools+%F0%9F%90%8D;Exploring+AI+and+intelligent+automation+%F0%9F%A4%96;Turning+ideas+into+working+software+%E2%9A%A1" alt="Typing introduction"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/toshkentboy-713?tab=followers"><img src="https://img.shields.io/github/followers/toshkentboy-713?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=38BDF8" alt="Followers"/></a>
-<a href="https://github.com/toshkentboy-713"><img src="https://komarev.com/ghpvc/?username=toshkentboy-713&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views"/></a>
-<a href="https://github.com/toshkentboy-713?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-F107A3?style=for-the-badge&logo=github" alt="Repositories"/></a>
+<a href="https://github.com/toshkentboy-713?tab=followers"><img src="https://img.shields.io/github/followers/toshkentboy-713?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=F5C542" alt="Followers"/></a>
+<a href="https://github.com/toshkentboy-713"><img src="https://komarev.com/ghpvc/?username=toshkentboy-713&style=for-the-badge&color=F5C542&label=PROFILE+VIEWS" alt="Profile views"/></a>
+<a href="https://github.com/toshkentboy-713?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-D4AF37?style=for-the-badge&logo=github" alt="Repositories"/></a>
 
 </div>
 
@@ -44,10 +44,10 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-0B3D91?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence"/>
-<img src="https://img.shields.io/badge/Automation-0284C7?style=for-the-badge&logo= zapier&logoColor=white" alt="Automation"/>
-<img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/Python-B8860B?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-B8860B?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/Automation-C9A227?style=for-the-badge&logo=zapier&logoColor=white" alt="Automation"/>
+<img src="https://img.shields.io/badge/REST_APIs-D4AF37?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
 <img src="https://img.shields.io/badge/MetaTrader_5-00A86B?style=for-the-badge" alt="MetaTrader 5"/>
 
 </div>
@@ -71,12 +71,12 @@
 <td width="50%">
 <h3>📨 SendEGram</h3>
 <p>Telegram-related messaging and automation project.</p>
-<a href="https://github.com/toshkentboy-713/SendEGram"><img src="https://img.shields.io/badge/VIEW_PROJECT-0B3D91?style=for-the-badge&logo=github&logoColor=white" alt="View SendEGram"/></a>
+<a href="https://github.com/toshkentboy-713/SendEGram"><img src="https://img.shields.io/badge/VIEW_PROJECT-B8860B?style=for-the-badge&logo=github&logoColor=white" alt="View SendEGram"/></a>
 </td>
 <td width="50%">
 <h3>🔔 Payvandlash2Alarm_bot</h3>
 <p>A bot project focused on welding-process notifications and alerts.</p>
-<a href="https://github.com/toshkentboy-713/Payvandlash2Alarm_bot"><img src="https://img.shields.io/badge/VIEW_PROJECT-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="View Payvandlash2Alarm_bot"/></a>
+<a href="https://github.com/toshkentboy-713/Payvandlash2Alarm_bot"><img src="https://img.shields.io/badge/VIEW_PROJECT-C9A227?style=for-the-badge&logo=github&logoColor=white" alt="View Payvandlash2Alarm_bot"/></a>
 </td>
 </tr>
 <tr>
@@ -95,12 +95,12 @@
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=toshkentboy-713&show_icons=true&hide_border=true&bg_color=050B1A&title_color=38BDF8&icon_color=00B4FF&text_color=DCEBFF&rank_icon=github" alt="GitHub statistics"/>
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toshkentboy-713&layout=compact&hide_border=true&bg_color=050B1A&title_color=38BDF8&text_color=DCEBFF" alt="Top languages"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=toshkentboy-713&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=F5C542&icon_color=D4AF37&text_color=F5F1E6&rank_icon=github" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toshkentboy-713&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=F5C542&text_color=F5F1E6" alt="Top languages"/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=toshkentboy-713&hide_border=true&background=050B1A&ring=00B4FF&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=DCEBFF&dates=8BA6C9" alt="GitHub contribution streak"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=toshkentboy-713&hide_border=true&background=0B0B0D&ring=D4AF37&fire=F5C542&currStreakLabel=F5C542&sideLabels=F5F1E6&dates=C9BFA7" alt="GitHub contribution streak"/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=toshkentboy-713&bg_color=050B1A&color=38BDF8&line=7B2FF7&point=F107A3&area=true&hide_border=true" alt="Contribution activity graph"/>
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=toshkentboy-713&bg_color=0B0B0D&color=F5C542&line=7B2FF7&point=F107A3&area=true&hide_border=true" alt="Contribution activity graph"/>
 
 </div>
 
@@ -108,11 +108,11 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/AI_Agents-0B3D91?style=flat-square" alt="AI Agents"/>
-<img src="https://img.shields.io/badge/Python_Engineering-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Engineering"/>
-<img src="https://img.shields.io/badge/API_Development-0EA5E9?style=flat-square" alt="API Development"/>
-<img src="https://img.shields.io/badge/Docker_&_Linux-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker and Linux"/>
-<img src="https://img.shields.io/badge/Database_Design-075985?style=flat-square&logo=postgresql&logoColor=white" alt="Database Design"/>
+<img src="https://img.shields.io/badge/AI_Agents-B8860B?style=flat-square" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Python_Engineering-B8860B?style=flat-square&logo=python&logoColor=white" alt="Python Engineering"/>
+<img src="https://img.shields.io/badge/API_Development-D4AF37?style=flat-square" alt="API Development"/>
+<img src="https://img.shields.io/badge/Docker_&_Linux-C9A227?style=flat-square&logo=docker&logoColor=white" alt="Docker and Linux"/>
+<img src="https://img.shields.io/badge/Database_Design-8A6D1D?style=flat-square&logo=postgresql&logoColor=white" alt="Database Design"/>
 
 </div>
 
@@ -124,8 +124,8 @@
 
 ### ⭐ Thanks for visiting my profile!
 
-**<span style="color:#38BDF8">Build</span> • <span style="color:#0B3D91">Learn</span> • <span style="color:#00B4FF">Improve</span>**
+**<span style="color:#F5C542">Build</span> • <span style="color:#B8860B">Learn</span> • <span style="color:#D4AF37">Improve</span>**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4FF,50:0B3D91,100:020617&height=110&section=footer" width="100%" alt="Colorful footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,50:3A2A0A,100:09090B&height=110&section=footer" width="100%" alt="Premium black and gold footer"/>
 
 </div>
