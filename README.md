@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A12,45:14532D,75:166534,100:B8860B&height=190&section=header&text=HAPPY%20NEW%20YEAR%202027&fontSize=38&fontColor=FDE68A&fontAlignY=38&desc=Fresh%20Ideas%20%E2%80%A2%20New%20Projects%20%E2%80%A2%20Bright%20Beginnings&descAlignY=62&descSize=15" width="100%" alt="Happy New Year 2027 festive green and gold banner"/>
+
+❄️ &nbsp; 🎄 &nbsp; ✨ &nbsp; **WELCOME TO MY PROFILE** &nbsp; ✨ &nbsp; 🎄 &nbsp; ❄️
+
+</div>
+
 <!-- Profile README for https://github.com/toshkentboy-713 -->
 
 <div align="center">
@@ -9,7 +17,7 @@
 I build practical software, explore AI-powered solutions, and turn ideas into working projects.
 
 [![GitHub followers](https://img.shields.io/github/followers/toshkentboy-713?style=for-the-badge&logo=github&label=Followers)](https://github.com/toshkentboy-713?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=toshkentboy-713&style=for-the-badge&color=9B8AFB)](https://github.com/toshkentboy-713)
+[![Profile views](https://komarev.com/ghpvc/?username=toshkentboy-713&style=for-the-badge&color=D4AF37)](https://github.com/toshkentboy-713)
 
 </div>
 
@@ -87,5 +95,9 @@ I build practical software, explore AI-powered solutions, and turn ideas into wo
 **Thanks for visiting my profile!** ⭐
 
 *Build • Learn • Improve • Repeat*
+
+❄️ &nbsp; ✨ &nbsp; 🎁 &nbsp; 🌟 &nbsp; 🎁 &nbsp; ✨ &nbsp; ❄️
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8860B,45:166534,100:071A12&height=120&section=footer" width="100%" alt="Festive New Year green and gold footer"/>
 
 </div>
